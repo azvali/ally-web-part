@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "new-hires-summary-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/newHiresSummary/NewHiresSummaryWebPart.js",
+          "manifest": "./src/webparts/newHiresSummary/NewHiresSummaryWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "NewHiresSummaryWebPartStrings": "lib/webparts/newHiresSummary/loc/{locale}.js"
+  }
+}
